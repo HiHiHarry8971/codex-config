@@ -14,3 +14,11 @@
 !/skills/project-workflow/references/acceptance.md
 !/skills/project-workflow/references/delegation.md
 !/skills/project-workflow/references/reporting.md
+!/skills/self-improvement/SKILL.md
+!/skills/self-improvement/agents/openai.yaml
+!/skills/self-improvement/scripts/collab.py
+!/hooks/correction_signal.py
+!/hooks/project_context.py
+!/tools/audit.py
+!/tools/hook_config.py
+!/tests/test_local.py

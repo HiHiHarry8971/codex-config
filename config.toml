@@ -88,7 +88,7 @@ enabled = true
 prefer_mxc = true
 js_repl = false
 memories = true
-hooks = false
+hooks = true
 
 [memories]
 generate_memories = true
