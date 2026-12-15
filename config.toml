@@ -1,0 +1,107 @@
+model_auto_compact_token_limit = 120000
+tool_output_token_limit = 4000
+model_context_window = 1000000
+model_reasoning_effort = "low"
+personality = "pragmatic"
+model_reasoning_summary = "concise"
+model = "gpt-6.3-astra"
+service_tier = "default"
+[desktop]
+conversationDetailMode = "STEPS_COMMANDS"
+notifications-turn-mode = "always"
+show-context-window-usage = true
+appearanceTheme = "dark"
+appearanceDarkCodeThemeId = "ayu"
+avatar-overlay-mascot-width-px = 80
+selected-avatar-id = "bsod"
+composerPlainTextMode = true
+composerEnterBehavior = "enter"
+localeOverride = "zh-CN"
+appearanceLightCodeThemeId = "vscode-plus"
+notifications-sound = "default"
+enabled-reasoning-efforts = ["low", "medium", "high", "xhigh", "ultra", "persistent", "max"]
+migratedFollowUpQueueToSteer = true
+autoArchiveAfterDays = 90
+
+[desktop.appearanceDarkChromeTheme]
+accent = "#e6b450"
+accentSource = "custom"
+contrast = 60
+ink = "#bfbdb6"
+opaqueWindows = true
+surface = "#10141c"
+
+[desktop.appearanceDarkChromeTheme.fonts]
+ui = 'ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'
+
+[desktop.appearanceDarkChromeTheme.semanticColors]
+diffAdded = "#70bf56"
+diffRemoved = "#f26d78"
+skill = "#d0a1ff"
+
+[desktop.appearanceLightChromeTheme]
+accent = "#007acc"
+accentSource = "custom"
+contrast = 45
+ink = "#000000"
+opaqueWindows = false
+surface = "#ffffff"
+
+[desktop.appearanceLightChromeTheme.fonts]
+
+[desktop.appearanceLightChromeTheme.semanticColors]
+diffAdded = "#008000"
+diffRemoved = "#ee0000"
+skill = "#0000ff"
+
+[windows]
+sandbox = "elevated"
+
+[plugins."documents@openai-primary-runtime"]
+enabled = true
+
+[plugins."pdf@openai-primary-runtime"]
+enabled = true
+
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = true
+
+[plugins."presentations@openai-primary-runtime"]
+enabled = true
+
+[plugins."template-creator@openai-primary-runtime"]
+enabled = true
+
+[plugins."chrome@openai-bundled"]
+enabled = true
+
+[plugins."browser@openai-bundled"]
+enabled = true
+
+[plugins."unified-computer-use@openai-bundled"]
+enabled = true
+
+[plugins."visualize@openai-bundled"]
+enabled = true
+
+[features]
+prefer_mxc = true
+js_repl = false
+memories = true
+hooks = false
+
+[memories]
+generate_memories = true
+use_memories = true
+
+[plugins."codex-app-tools@openai-bundled"]
+enabled = true
+
+[plugins."computer-use@openai-bundled"]
+enabled = true
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 2
+default_subagent_model = "gpt-6.2-sol"
+default_subagent_reasoning_effort = "low"

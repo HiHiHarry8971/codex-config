@@ -1,0 +1,10 @@
+[
+  {
+    "command": "composer.toggleDictation",
+    "key": "`"
+  },
+  {
+    "command": "globalDictationHold",
+    "key": "`"
+  }
+]

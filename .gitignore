@@ -1,0 +1,16 @@
+*
+!*/
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/agents/reviewer.toml
+!/agents/scanner.toml
+!/agents/visual_reviewer.toml
+!/agents/worker.toml
+!/config.toml
+!/keybindings.json
+!/skills/learning/SKILL.md
+!/skills/project-workflow/SKILL.md
+!/skills/project-workflow/references/acceptance.md
+!/skills/project-workflow/references/delegation.md
+!/skills/project-workflow/references/reporting.md
